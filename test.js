@@ -80,6 +80,17 @@ describe('at', () => {
         cancel();
     });
 
+    it('should schedule a time that has passed for the same time the next day', () => {
+        const callback = () => { };
+        const scheduled = captureScheduledTimer(
+            () => Metime.at([12, 34, 55], callback),
+        );
+
+        assert.equal(scheduled.callback, callback);
+        assert.equal(scheduled.delay, 86398750);
+        assert.equal(typeof scheduled.result, 'function');
+    });
+
     test('should validate hour, minute, second, and millisecond types', () => {
         assert.throws(
             () => Metime.at(['12', 0], () => { }),

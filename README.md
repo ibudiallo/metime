@@ -101,8 +101,8 @@ const cancelHourlyUpdate = Metime.nextHour(() => {
 
 `at([hour, minute, second, millisecond], callback)` schedules a callback for
 the specified local time. Values default to zero, so the array can be shortened.
-If that time has already passed today, it schedules for the next day. It
-returns a cancellation function.
+If the requested time has passed when `at()` is called, it schedules for that
+same local time on the next calendar day. It returns a cancellation function.
 
 ```js
 const cancelBedtimeReminder = Metime.at([20, 30], () => {
@@ -137,3 +137,22 @@ animation('bounce', 0.3)
     showFinishedState();
   });
 ```
+
+## Available functions
+
+- `Metime.wait(delay)` — returns a promise that resolves with the `wait`
+  function, allowing additional delays to be chained.
+- `Metime.timer(callback, delay)` — schedules a callback after a delay and
+  returns a cancellation function.
+- `Metime.nextSecond(callback)` — schedules a callback at the next second
+  boundary.
+- `Metime.nextMinute(callback)` — schedules a callback at the next minute
+  boundary.
+- `Metime.nextHour(callback)` — schedules a callback at the next hour boundary
+  and returns a cancellation function.
+- `Metime.at([hour, minute, second, millisecond], callback)` — schedules at a
+  local time of day (the next day if that time has passed) and returns a
+  cancellation function.
+
+All delay values are in seconds. The time values accepted by `Metime.at` are
+local time; hour, minute, second, and millisecond values default to zero.
