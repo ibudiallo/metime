@@ -1,5 +1,5 @@
 {
-  "name": "metime",
+  "name": "@ibudiallo/metime",
   "version": "1.0.0",
   "description": "Some useful time scheduling functions",
   "keywords": [
