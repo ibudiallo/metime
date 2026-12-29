@@ -12,9 +12,9 @@ const timer = (fn, delay) => {
 
 const wait = (delay) => {
     return new Promise((resolve) => {
-        setTimeout(() => {
+        timer(() => {
             resolve(wait);
-        }, delay * 1000);
+        }, delay);
     });
 };
 
