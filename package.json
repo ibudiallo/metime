@@ -1,0 +1,31 @@
+{
+  "name": "metime",
+  "version": "1.0.0",
+  "description": "Some useful time scheduling functions",
+  "keywords": [
+    "time",
+    "scheduling",
+    "animation",
+    "timed",
+    "timers"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://github.com/ibudiallo/metime#readme",
+  "bugs": {
+    "url": "https://github.com/ibudiallo/metime/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ibudiallo/metime.git"
+  },
+  "files": ["index.js"],
+  "license": "MIT",
+  "author": "Ibrahim Diallo",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  }
+}
