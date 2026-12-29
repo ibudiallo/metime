@@ -10,7 +10,7 @@
     "timers"
   ],
   "engines": {
-    "node": ">=18"
+    "node": ">=18.8"
   },
   "homepage": "https://github.com/ibudiallo/metime#readme",
   "bugs": {
@@ -20,11 +20,12 @@
     "type": "git",
     "url": "git+https://github.com/ibudiallo/metime.git"
   },
-  "files": ["index.js"],
+  "files": ["index.js", "index.d.ts"],
   "license": "MIT",
   "author": "Ibrahim Diallo",
   "type": "module",
   "main": "index.js",
+  "types": "index.d.ts",
   "scripts": {
     "test": "node --test"
   }
